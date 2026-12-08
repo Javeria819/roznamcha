@@ -55,7 +55,7 @@ Replace this picture with your own. Take a screenshot of the home screen greetin
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+I asked AI to explain the TODOs, errors and steps in simple Urdu, but I wrote all the code myself.
 
 ## Next weeks
 
