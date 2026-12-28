@@ -12,8 +12,8 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 
 ### Entry 1: two solutions, compared
 
-- **The prompt (or a summary of it):**
-- **What the AI produced:**
-- **What was wrong or missing, and how I found it:**
-- **What I changed:**
-- **One thing I learned:**
+- **The prompt (or a summary of it):** I asked AI for two different solutions for `sortEntries` (TODO 4), and for each one how its number of steps grows from 10 to 100 to 1,000 entries, and whether it changes the list it was given.
+- **What the AI produced:** Solution 1 copies the list with `[...entries]`, then uses a `switch` on the order and `copy.sort(...)` with `compareTo`. AI said it is O(n log n). Solution 2 also copies the list, but sorts the copy with a bubble sort I can see: a loop inside a loop that compares neighbours and swaps them. AI said it is O(n²).
+- **What was wrong or missing, and how I found it:** Nothing was wrong. I put each solution in `entry_queries.dart` in turn, saved, and ran `flutter test test/entry_queries_test.dart`. Both gave `+7: All tests passed!`. Both sort a copy, so the given list stays as it is, and the test "Sorting gives a new list and leaves the given list alone" passed for both.
+- **What I changed:** I kept Solution 1 and removed Solution 2, because it grows more slowly when the list gets bigger, and it is shorter and easier for me to explain. I did not change Solution 1.
+- **One thing I learned:** `sort` changes the list it is called on, so I must sort a copy. I also learned that two solutions can both be correct but one can be much slower: a loop inside a loop is O(n²).
