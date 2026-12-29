@@ -17,3 +17,16 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 - **What was wrong or missing, and how I found it:** Nothing was wrong. I put each solution in `entry_queries.dart` in turn, saved, and ran `flutter test test/entry_queries_test.dart`. Both gave `+7: All tests passed!`. Both sort a copy, so the given list stays as it is, and the test "Sorting gives a new list and leaves the given list alone" passed for both.
 - **What I changed:** I kept Solution 1 and removed Solution 2, because it grows more slowly when the list gets bigger, and it is shorter and easier for me to explain. I did not change Solution 1.
 - **One thing I learned:** `sort` changes the list it is called on, so I must sort a copy. I also learned that two solutions can both be correct but one can be much slower: a loop inside a loop is O(n²).
+
+
+## Week 6
+
+Entry 1 is required this week. Steps 6 and 7 of the handout tell you what to do.
+
+### Entry 1: a model class from JSON, checked with a test
+
+- **Prompt to AI (paste it or summarize):** I asked AI to write Weather.fromJson from the TODO 1 comment.
+- **What it produced:** Three lines that read current and current_units and return a Weather.
+- **What was wrong or surprising:** Nothing was wrong. My own test with the real Lahore response passed.
+- **What I changed and why:** I only formatted the code and wrote my own test.
+- **What I learned:** Temperature can come as 20 or 19.9, so as num and toDouble handles both.
