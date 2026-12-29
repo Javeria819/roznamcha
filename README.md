@@ -49,7 +49,7 @@ There are 77 tests in thirteen files. On the untouched starter, 58 pass and 19 f
 
 ## My screenshot
 
-![The home screen with the temperature on my phone](screenshot.png)
+![The home screen with the temperature on my phone](screenshot.jpg)
 
 Replace this picture with your own. Take a screenshot of the home screen on your phone while it shows the temperature, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
