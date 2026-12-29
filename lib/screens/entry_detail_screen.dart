@@ -5,7 +5,6 @@ import '../widgets/mood_icon.dart';
 
 /// Step 3 of Roznamcha: the detail screen, which shows one whole entry.
 ///
-///
 /// The entry arrives through the constructor: the home screen builds this
 /// screen with the entry the user tapped. That is how data goes forward
 /// from one screen to the next.
